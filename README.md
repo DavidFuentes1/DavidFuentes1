@@ -1,16 +1,66 @@
-## Hi there 👋
+# 👋 Hi, I'm David Fuentes
 
-<!--
-**DavidFuentes1/DavidFuentes1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Science Student | Backend & Data Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in backend development, databases,
+data analysis, machine learning, and cloud technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building projects that combine software development with data and
+learning new technologies through practical projects.
+
+## 🛠️ Technologies & Tools
+
+### Programming & Backend
+- Python
+- FastAPI
+- Go
+- JavaScript / TypeScript
+- React
+
+### Databases
+- SQL Server
+- Oracle
+- MySQL
+- PostgreSQL
+
+### Data & Machine Learning
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Machine Learning
+- Data Analysis
+
+### Cloud & DevOps
+- AWS
+- Docker
+- Git
+- GitHub
+
+## 🚀 Featured Projects
+
+### Track-Hub
+Backend and web application developed using FastAPI, React, TypeScript and SQL Server.
+
+### Machine Learning Projects
+Projects focused on data cleaning, clustering, classification and exploratory data analysis using Python and Scikit-learn.
+
+### Cloud & Infrastructure
+Academic projects involving AWS, Docker, distributed systems and cloud infrastructure.
+
+## 📚 Currently Learning
+
+- .NET / C#
+- Cloud Architecture
+- Backend Development
+- Machine Learning
+- Database Systems
+
+## 🎯 Goals
+
+Continue developing my skills in backend development, data engineering,
+machine learning and cloud technologies while building real-world projects.
+
+## 📫 Contact
+
+- GitHub: [DavidFuentes1](https://github.com/DavidFuentes1)
