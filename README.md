@@ -48,6 +48,30 @@ Projects focused on data cleaning, clustering, classification and exploratory da
 ### Cloud & Infrastructure
 Academic projects involving AWS, Docker, distributed systems and cloud infrastructure.
 
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=DavidFuentes1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="GitHub Stats"
+    height="180"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=DavidFuentes1&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+    height="180"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=DavidFuentes1&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
+</p>
+
+
 ## 📚 Currently Learning
 
 - .NET / C#
